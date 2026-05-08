@@ -1,0 +1,27 @@
+---
+description: 提交规范 — Conventional Commits
+globs: ["**/*"]
+alwaysApply: false
+---
+
+# 提交规范
+
+## Commit Message 格式
+```
+<type>(<scope>): <subject>
+```
+
+## Type 类型
+- `feat`：新功能
+- `fix`：修复 Bug
+- `refactor`：重构
+- `docs`：文档
+- `style`：格式
+- `perf`：性能
+- `test`：测试
+- `chore`：构建/工具
+
+## 纪律
+- 一个 commit 只做一件事
+- Commit message 使用英文
+- 不允许无意义的信息（如 "fix bug"、"update"）

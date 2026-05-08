@@ -1,0 +1,21 @@
+---
+description: 阶段执行规则 — 定义每个开发阶段的执行纪律
+globs: ["**/*"]
+alwaysApply: true
+---
+
+# 阶段执行规则
+
+## 阶段顺序
+需求(/prd) → 设计(/brief) → 原型(/design) → 计划(/plan) → 开发(/dev) → 审查(/check) → 修复(/fix) → 发布(/release)
+
+## 阶段纪律
+1. 每个阶段必须获得用户确认后才能进入下一阶段
+2. 跳过阶段需要用户明确同意
+3. 每个阶段的产物保存到约定路径
+4. 阶段完成前运行 `.agent/hooks/stop-gate.sh` 检查
+
+## 产物路径
+- `/prd` → `Product-Spec.md`
+- `/brief` → `Design-Brief.md`
+- `/plan` → `DEV-PLAN.md`
